@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #FFF0F5;
+    color: #4B2E39;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(to right, #F8BBD0, #C8A2C8);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #6A0DAD;
+    font-size: 40px;
+}
+
+.tagline {
+    margin-top: 10px;
+    color: #8E4585;
+    font-style: italic;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #DA70D6;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #8E4585;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    color: #6A0DAD;
+}
+
+h3 {
+    color: #8E4585;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+.categories {
+    margin-top: 20px;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card {
+    background-color: #F8BBD0;
+    border: 2px solid #C8A2C8;
+    border-radius: 10px;
+    padding: 15px;
+    width: 220px;
+    box-sizing: border-box;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #F4C2C2;
+    color: #6A0DAD;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+    nav li {
+        display: block;
+    }
+
+    .card-container {
+        display: block;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+
+.inspiration {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.inspiration a {
+  display: inline-block;
+  background-color: #E4A5B5;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.inspiration a:hover {
+  background-color: #8E4585;
+}
+.contact-form {
+  margin: 25px 0;
+}
+
+.contact-form form {
+  max-width: 500px;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #C8A2C8;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+.contact-form input[type="submit"] {
+  margin-top: 15px;
+  background-color: #8E4585;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.image-center {
+  width: 100%;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.image-center .page-img {
+  width: 100px;
+  max-width: 500xp;
+  height: 220px;
+  object-fit: cover;
+  background-color: #eee;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+
+
+
